@@ -1,0 +1,181 @@
+Exercice A1
+  1. Utilisez la fonction `print` pour afficher la phrase `"J'apprends Python !"`
+  2. Calculez le résultat de `17 + 35 * 2` et affichez le résultat (Vous pouvez placer le calcul directement dans la fonction `print` pour l'afficher)
+Exercice A2
+1. Créez une variable nommée `nom` et attribuez-y votre **nom**.
+2. Créez une variable nommée `age` et attribuez-y votre **âge**.
+3. Affichez une phrase contenant votre **nom** et votre **âge** en utilisant les variables que vous venez de créer. Par exemple, "Je m'appelle Jean et j'ai 25 ans."
+4. Modifiez la valeur de la variable age pour ajouter **10 ans** à votre **âge** actuel.
+5. Affichez à nouveau la phrase contenant votre **nom** et votre **âge** en utilisant les variables mises à jour. Par exemple, "Je m'appelle Jean et j'ai 35 ans maintenant."
+Exercice A3
+1. Définissez une variable `nom` contenant votre **nom** sous forme de chaîne de caractères.
+2. Définissez une variable `age` contenant votre **âge** sous forme d'un entier.
+3. Définissez une variable `taille` contenant votre **taille** sous forme d'un nombre à virgule flottante.
+4. Définissez une variable `est_etudiant` contenant une valeur booléenne et indiquant si vous êtes **étudiant ou non**.
+5. Utilisez la fonction `print` pour afficher les valeurs des variables précédemment définies.
+Les prints doivent être sous la forme suivantes :
+* "Nom: `valeur de la variable nom`
+* "Age: `valeur de la variable age`
+* "Taille: `valeur de la variable taille`
+* "Est étudiant: `valeur de la variable est_etudiant`
+6. Utilisez la fonction `type ` pour afficher avec la fonction `print` les types des variables précédemment définies.
+Les prints doivent être sous la forme suivantes :
+* "Type nom: `type de la variable nom`
+* "Type age: `type de la variable age`
+* "Type taille: `type de la variable taille`
+* "Type est étudiant: `type de la variable est_etudiant`
+Exercice A4
+1.	Découvrir le type « Liste » en Python :
+a.	https://www.w3schools.com/python/python_lists.asp
+b.	https://docs.python.org/fr/3/tutorial/datastructures.html
+2.	**Créez** une liste nommée `fruits` contenant les éléments `"pomme"`, `"banane"` et `"orange"`.
+3.	 **Ajoutez** `"kiwi"` à la liste `fruits`.
+4.	**Supprimez** `"orange"` de la liste `fruits`.
+5.	**Modifiez** le **deuxième** élément de la liste `fruits` en `"ananas"`.
+6.	**Affichez** la **longueur** de la liste `fruits`.
+7.	**Triez** la liste `fruits` par ordre alphabétique
+8.	**Affichez** la liste. *(N'oubliez pas d'afficher la liste pour que les tests passent)*
+Exercice A5
+1.	Découvrir le type « Dictionnaire » en Python :
+a.	https://www.w3schools.com/python/python_dictionaries.asp
+2.	**Créez** un **dictionnaire** appelé `fruits` avec les clés `"pomme"`, `"banane"` et `"orange"`, et respectivement les valeurs `"rouge"`, `"jaune"` et `"orange"`.
+3.	**Ajoutez** la clé `"kiwi"` avec la valeur `"vert"` au dictionnaire `fruits`.
+4.	**Accédez** à la valeur correspondant à la clé `"banane"` et stockez-la dans une variable appelée `couleur_banane`.
+5.	**Modifiez** la valeur associée à la clé `"pomme"` pour `"vert"`.
+6.	**Supprimez** la clé `"banane"` du dictionnaire `fruits`.
+7.	**Affichez** les clés restantes dans le dictionnaire.
+8.	**Afficher** les valeurs des différentes clés.
+
+Exercice 1
+Énoncé
+S’inspirer de l’exercie l’age du capitaine pour écrire un programme qui demande à l’utilisateur son
+année de naissance, puis qui calcule l’âge actuel en nombre de :
+• Années
+• Mois (nombre d’années * 12)
+• Semaines (nombre d’années * 52)
+• Jours (nombre de semaines * 7)
+• Heures (nombre de jours * 24)
+• Minutes (nombre d’heures * 60)
+• Secondes (nombre de minutes * 60)
+Exercice 2
+Énoncé
+Écrivez un programme qui demande deux nombres entiers à l’utilisateur. Le programme affichera
+ensuite la somme, la différence, le produit et le quotient et le reste de la division (Modulo) de ces
+deux nombres.
+Exercice 3
+Énoncé
+Reprendre l’exercice précédent, et écrivez un programme qui demande deux nombres réels à
+l’utilisateur. Le programme affichera ensuite la somme, la différence, le produit et le quotient de ces
+deux nombres.
+Exercice 4
+Énoncé
+Ecrivez un programme qui demande un nombre réel à l’utilisateur.
+A l’aide d’une fonction, le programme devra afficher l’arrondi supérieur et l’arrondi inférieur de ce nombre.
+Exercice 5
+Énoncé
+Chercher la position d’un caractère dans une chaîne en Python.
+Écrire un programme en Python qui demande à l’utilisateur de saisir une chaîne de caractère chet de lui renvoyer un message indiquant si la chaîne contient la lettre ‘p’ tout en indiquant sa position dans la chaîne.
+Exemple si l’utilisateur tape la chaîne ch = "apcpedagogie" le programme lui renvoie :
+ • Le caractère ‘p’ se trouve à la position : 1 dans la chaîne ch
+ • Le caractère ‘p’ se trouve à la position : 3 dans la chaîne ch
+ Exercice 6
+Énoncé
+Permuter le premier et le dernier caractère d’une chaîne en Python.
+Écrire un programme en langage Python, qui :
+• Demande à l’utilisateur de saisir une chaîne de caractère ch
+• Permet d’afficher le nombre de caractère de cette chaîne
+• Échange le premier et le dernier caractère de cette chaîne
+Exercice 7
+Énoncé
+Chercher le nombre d’occurrence d’un caractère dans une chaîne en Python
+• Écrire un programme en Python qui demande à l’utilisateur de saisir une chaîne de caractère
+chet de lui renvoyer un message indiquant le nombre d’occurrences de chaque caractère dans
+la chaîne.
+• Exemple pour la chaîne de caractère ch = " apcpedagogie.com c’est une plateforme qui
+fournit des cours pédagogiques accessibles à tous les niveaux" le programme doit
+afficher :
+“‘python Tapez la valeur de ch : apcpedagogie.com c’est une plateforme qui fournit des cours
+pédagogiques accessibles à tous les niveaux Le nombre d’occurrences du caractère:a dans la chaine
+ch est : 6 Le nombre d’occurrences du caractère:p dans la chaine ch est : 4 Le nombre d’occurrences
+du caractère:c dans la chaine ch est : 6 Le nombre d’occurrences du caractère:e dans la chaine ch est
+: 12 Le nombre d’occurrences du caractère:d dans la chaine ch est : 3 Le nombre d’occurrences du
+caractère:g dans la chaine ch est : 4 Le nombre d’occurrences du caractère:o dans la chaine ch est
+: 7 Le nombre d’occurrences du caractère:i dans la chaine ch est : 6 Le nombre d’occurrences du
+caractère:. dans la chaine ch est : 1 Le nombre d’occurrences du caractère:m dans la chaine ch est :
+2 Le nombre d’occurrences du caractère: dans la chaine ch est : 13 Le nombre d’occurrences du
+caractère: , dans la chaine ch est : 1 Le nombre d’occurrences du caractère:s dans la chaine ch est
+: 9 Le nombre d’occurrences du caractère:t dans la chaine ch est : 4 Le nombre d’occurrences du
+caractère:u dans la chaine ch est : 7 Le nombre d’occurrences du caractère:n dans la chaine ch est
+: 3 Le nombre d’occurrences du caractère:l dans la chaine ch est : 3 Le nombre d’occurrences du
+caractère:f dans la chaine ch est : 2 Le nombre d’occurrences du caractère:r dans la chaine ch est :
+3 Le nombre d’occurrences du caractère:q dans la chaine ch est : 2 Le nombre d’occurrences du
+caractère:é dans la chaine ch est : 1 Le nombre d’occurrences du caractère:b dans la chaine ch est
+: 1 Le nombre d’occurrences du caractère:à dans la chaine ch est : 1 Le nombre d’occurrences du
+caractère:v dans la chaine ch est : 1 Le nombre d’occurrences du caractère:x dans la chaine ch est : 1
+Exercice 8
+Énoncé
+Soit une chaîne de caractère chaine01 = “P@#ynMo@HameD26atˆ&i5ve“
+1. Écrire une fonction python qui permet de compter toutes les caractères, minuscules, majuscules, chiffres et
+symboles spéciaux de cette chaîne (chaine01)
+2. Organisez les chaînes de caractères de manière à ce que les lettres minuscules viennent en premier, puis les majuscules ensuite les nombres et enfin les symboles
+3. Écrire une fonction python qui renvoie la somme et la moyenne des chiffres qui apparaissent dans la chaîne, en ignorant tous les autres caractères
+4. Écrire une fonction python qui compte les occurrences de tous les caractères de cette chaîne, le résultat doit ressembler à l’exemple suivant: {‘P’: 1, ‘@’: 2, ‘2’: 1, ‘o’: 1}
+5. Réaliser une fonction qui permet d’inverser la chaîne donnée (chaine01)
+6. Réaliser une fonction qui permet de trouver la dernière position d’une sous-chaîne “ˆ&i” dans cette chaîne.
+
+Exercice B1
+Énoncé
+Demandez à l'utilisateur de fournir deux nombres avec la fonction input. Stockez ces valeurs dans  “nombre1” et  “nombre2”.
+“nombre1” et  “nombre2” sont des chaînes de caractères (str). Utilisez la méthode “isnumeric” (explication de la méthode) pour vérifier que ce sont des nombres.
+Si ce n'est pas le cas, sortez du programme en générant une exception avec le mot clé “raise”.
+Sinon, convertissez les deux nombres en nombres entiers avec la fonction  “int”.
+Créez une variable “operation” et utilisez “input” pour obtenir l'opération souhaitée par l'utilisateur.
+Vérifiez que l'opération est valide (+, -, * ou /). Sinon, quittez le programme.
+Effectuez le calcul en fonction de la valeur de “operation” (par exemple en utilisant if - elif - else) et stockez le résultat dans la variable “resultat”.
+Attention, il est impossible de diviser un nombre par 0, il faut donc prévoir une structure conditionnelle supplémentaire pour quitter le programme si le deuxième nombre est 0.
+Astuce : lors de la division, utilisez la fonction round pour arrondir le résultat et le rendre plus lisible !
+Affichez le résultat.
+Exercice B1 - 11
+Réalisez le même exercice en utilisant une structure de choix pour les op.
+
+Exercice B2
+Énoncé
+Demandez à l'utilisateur de saisir une liste de nombres séparés par des virgules (par exemple : "1,2,3,4").
+Stockez cette valeur dans une variable nombres. “nombres” est une chaîne de caractères (str).
+Utilisez la fonction “split”  (explication de la fonction) pour transformer cette chaîne de caractères en une variable de type liste  “liste”. ”liste” est une liste de chaîne de caractères.
+Transformez “liste” en une liste d'entiers “liste_entiers”, en utilisant la fonction  “int”. Vous devrez convertir chaque élément un par un ! Utilisez une boucle.
+Calculez et affichez la somme des nombres dans la liste.
+Calculez et affichez la moyenne des nombres dans la liste.
+Calculez et affichez le nombre de nombres dans la liste qui sont supérieurs à la moyenne.
+
+Exercice B3
+Énoncé
+Créez une fonction appelée “salaire_mensuel(salaire_annuel)” qui prend en paramètre un salaire annuel
+et retourne le salaire mensuel correspondant en divisant le salaire annuel par 12.
+Créez une fonction appelée “salaire_hebdomadaire(salaire_mensuel)” qui prend en paramètre un salaire mensuel
+et retourne le salaire hebdomadaire correspondant en divisant le salaire mensuel par 4.
+Créez une fonction appelée “salaire_horaire(salaire_hebdomadaire, heures_travaillees)” qui prend en paramètres un salaire hebdomadaire et le nombre d'heures travaillées par semaine,
+et retourne le salaire horaire correspondant en divisant le salaire hebdomadaire par le nombre d'heures travaillées par semaine.
+Demandez à l'utilisateur de saisir son salaire annuel.
+Demandez à l'utilisateur de saisir le nombre d'heures travaillées par semaine.
+Appelez les fonctions précédemment créées pour calculer le salaire horaire correspondant.
+Affichez le résultat sous la forme : "Votre salaire horaire est de XX euros".
+
+Exercice C1 : Calculer des sommes
+Énoncé
+Écrire un programme en Python pour calculer :
+1 + 2 + 3 + … + 100
+1 + 3 + 5 + … + 99
+
+Exercice C2 : Feuilles de papier
+Énoncé
+On dispose d'une feuille de papier d'épaisseur 0,1 mm.
+Combien de fois doit-on la plier au minimum pour que l'épaisseur dépasse la hauteur de la tour Eiffel 324 m.
+Écrire un programme en Python pour résoudre ce problème.
+
+Exercice C3 : Tables de multiplication
+Énoncé
+Écrire un programme en python pour réviser ses tables de multiplication.
+Le programme tire 2 entiers au hasard et demande à l'utilisateur le produit.
+On interrogera 10 fois l'utilisateur. 1 pt par bonne réponse et -1 sinon.
+
